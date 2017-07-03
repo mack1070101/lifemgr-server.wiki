@@ -1,7 +1,23 @@
 * User
+- Username
+- First name
+- Last name
+- Password hash?
+- Date of Birth
+- Location
+- Time preference
+- News sources
 
 * Note
+- Type
+- Text
+** List
+- Bullet points
+- Store as a CSV?
+*** To_Do
+- Due date
 
-* To_Do
+** Reminder
+- Reminder time
+- Period
 
-* Reminder
