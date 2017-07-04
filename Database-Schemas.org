@@ -4,6 +4,7 @@
 - Last name
 - Password hash?
 - Date of Birth
+- Date format
 - Location
 - Time preference
 - News sources
