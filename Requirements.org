@@ -1,11 +1,14 @@
 * Requirements
-1. Use Postgres to store data
-2. Create new users
+** Users
+1. Create new users
     - Store profile data
-3. Store logins for users
-4. Authenticate users
-5. Store To Dos 
-6. Store Reminders
-7. Store photos for User collage
-8. Ensure users can only access their data
-9. Encrypted connections
+2. Delete Users
+3. Edit users
+4. Store logins for users
+5. Authenticate users
+* Notes
+1. Create note/to do/list/reminder
+2. Edit note/to do/list/reminder
+3. Delete note/to do/list/reminder
+4. Store photos for User collage?
+
