@@ -11,6 +11,8 @@
 * Note
 - Type
 - Text
+- Created 
+- Last edit
 ** List
 - Bullet points
 - Store as a CSV?
